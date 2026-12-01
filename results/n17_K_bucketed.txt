@@ -1,0 +1,5 @@
+n=17 seed=20261130 jobs=14 buckets=4 commit=233d63f mode=Kbar-only
+free_trees=48629 orientations=3186950144 A000238=1166732814
+Kbar: distinct 1166732814 collision_records=0
+seconds=1152
+VERIFIED Conj 1.2 (and hence 1.1) for n=17

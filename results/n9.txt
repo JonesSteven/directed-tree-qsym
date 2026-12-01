@@ -1,0 +1,7 @@
+n=9 seed=20261130 jobs=14 commit=233d63f
+free_trees=47 orientations=12032 A000238=5743
+Kbar: records 5743 distinct 5743 collision_records=0
+X:    records 5743 distinct 5743 collision_records=0
+fingerprint_seconds=0 merge_seconds=0
+VERIFIED Conj 1.2 (and hence 1.1) for n=9
+VERIFIED Conj 1.1 for n=9

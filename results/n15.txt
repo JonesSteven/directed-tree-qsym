@@ -1,0 +1,7 @@
+n=15 seed=20261130 jobs=14 commit=233d63f
+free_trees=7741 orientations=126828544 A000238=50235931
+Kbar: records 50235931 distinct 50235931 collision_records=0
+X:    records 50235931 distinct 50235931 collision_records=0
+fingerprint_seconds=15 merge_seconds=9
+VERIFIED Conj 1.2 (and hence 1.1) for n=15
+VERIFIED Conj 1.1 for n=15

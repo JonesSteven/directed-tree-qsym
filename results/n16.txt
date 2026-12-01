@@ -1,0 +1,7 @@
+n=16 seed=20261130 jobs=14 commit=233d63f
+free_trees=19320 orientations=633077760 A000238=240872654
+Kbar: records 240872654 distinct 240872654 collision_records=0
+X:    records 240872654 distinct 240872654 collision_records=0
+fingerprint_seconds=91 merge_seconds=41
+VERIFIED Conj 1.2 (and hence 1.1) for n=16
+VERIFIED Conj 1.1 for n=16

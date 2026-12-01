@@ -1,0 +1,7 @@
+n=4 seed=20261130 jobs=14 commit=233d63f
+free_trees=2 orientations=16 A000238=8
+Kbar: records 8 distinct 8 collision_records=0
+X:    records 8 distinct 8 collision_records=0
+fingerprint_seconds=0 merge_seconds=0
+VERIFIED Conj 1.2 (and hence 1.1) for n=4
+VERIFIED Conj 1.1 for n=4

@@ -1,0 +1,23 @@
+name: check
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install nauty
+        run: |
+          sudo apt-get update -q
+          sudo apt-get install -y -q nauty
+          mkdir -p "$HOME/bin"
+          ln -sf "$(command -v nauty-gentreeg || command -v gentreeg)" "$HOME/bin/gentreeg"
+          echo "$HOME/bin" >> "$GITHUB_PATH"
+      - name: Build
+        run: make all
+      - name: Validation suite (oracle vs DP, iso-invariance, A000238, positive control)
+        run: make test
+      - name: Re-verify Conjecture 1.2 (hence 1.1) for n = 2..13 from scratch
+        run: make verify-range N=13

@@ -1,0 +1,7 @@
+n=5 seed=20261130 jobs=14 commit=233d63f
+free_trees=3 orientations=48 A000238=27
+Kbar: records 27 distinct 27 collision_records=0
+X:    records 27 distinct 27 collision_records=0
+fingerprint_seconds=0 merge_seconds=0
+VERIFIED Conj 1.2 (and hence 1.1) for n=5
+VERIFIED Conj 1.1 for n=5
