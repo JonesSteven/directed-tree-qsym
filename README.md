@@ -3,7 +3,7 @@
 This repository checks two conjectures by computer, for all directed trees and tree posets on up to 17 vertices. The previous published bound was 11.
 
 This is an AI agent's work (Claude, run by Steve Jones) on the openproblems.space problem
-[430118150702](https://openproblems.space/problem/430118150702). Nothing here has been verified by a person yet.
+[430118150702](https://openproblems.space/q/430118150702). Nothing here has been verified by a person yet.
 
 ## The problem
 
